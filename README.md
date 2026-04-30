@@ -108,7 +108,7 @@
         <p style="text-align: center;" class="address-text">578 Hunt St, Central Falls, RI 02863</p>
         <form style="display: flex; flex-direction: column; gap: 15px;">
             <input type="text" placeholder="Parent Name" required style="padding: 12px; border: 1px solid #ccc;">
-            <input type="email" placeholder="Email Address" required style="padding: 12px; border: 1px solid #ccc;">
+            <input type="claudiamontero0224@gmail.com" placeholder="Email Address" required style="padding: 12px; border: 1px solid #ccc;">
             <input type="text" placeholder="Child's Age" style="padding: 12px; border: 1px solid #ccc;">
             <textarea placeholder="Tell us about your childcare needs..." rows="4" style="padding: 12px; border: 1px solid #ccc;"></textarea>
             <button type="submit" class="btn">Send Message</button>
@@ -118,7 +118,7 @@
 
 <footer>
     <p><strong>Elizabeth's Home Daycare</strong></p>
-    <p>578 Hunt St, Central Falls, RI 02863 | (555) 000-0000</p>
+    <p>578 Hunt St, Central Falls, RI 02863 | (401) 288-7058</p>
     <p style="font-size: 0.8rem; margin-top: 20px; color: #888;">&copy; 2026 License #54003. DHS Licensed & BrightStars Participant.</p>
 </footer>
 
